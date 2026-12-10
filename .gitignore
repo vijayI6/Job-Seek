@@ -1,0 +1,81 @@
+# ==============================================================================
+# JobSeek - Root .gitignore
+# ==============================================================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Build & Distribution Outputs
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+coverage/
+.nyc_output/
+
+# Logs & Runtime Files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Caches & Temporary Files
+.eslintcache
+.stylelintcache
+.npm/
+.cache/
+.parcel-cache/
+.turbo/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE & Editor Directories
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Operating System Artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Local Database Dumps & Uploads
+*.sqlite
+*.db
+dump/
+uploads/
